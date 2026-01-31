@@ -1,0 +1,5 @@
+{
+  "name": "CN Futures Pro - 中国期货实时交易终端",
+  "description": "Professional real-time monitoring and trading dashboard for China Futures Markets (SHFE, DCE, CZCE, CFFEX, INE). Features AI-powered market analysis, dynamic charting, and portfolio management.",
+  "requestFramePermissions": []
+}
